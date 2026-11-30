@@ -162,9 +162,9 @@ plt.show()
 ```
 
 ### Developed By:
-**Name:** MIDHUN S
+**Name:** KIRAN KUMAR CS
 
-### Register No: 212224230158
+### Register No: 212224240076
 
 ---
 
